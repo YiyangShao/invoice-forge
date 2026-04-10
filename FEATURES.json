@@ -1,0 +1,79 @@
+{
+  "project": "InvoiceForge",
+  "spec": "SPEC.md",
+  "version": "v1.0",
+  "features": [
+    {
+      "id": "invoice-form",
+      "name": "Invoice 表单",
+      "description": "用户可以填写 Invoice 编号、日期、到期日、发件人信息、收件人信息、账单明细、多行项目支持、货币选择、税费计算、备注字段",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "realtime-preview",
+      "name": "实时 PDF 预览",
+      "description": "所有表单输入实时反映到预览区，预览区可滚动查看完整 Invoice",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "pdf-download",
+      "name": "PDF 下载",
+      "description": "一键下载 PDF 文件，文件名格式 Invoice-{编号}-{客户名}.pdf，布局专业干净无 logo",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "template-selector",
+      "name": "模板选择器",
+      "description": "3 个模板（Professional / Modern / Minimal），模板切换实时预览，localStorage 记住选择",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "localstorage-persist",
+      "name": "localStorage 记住用户信息",
+      "description": "发件人信息填过一次后，下次打开页面自动填充",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "mobile-responsive",
+      "name": "移动端响应式",
+      "description": "在 iPhone 12 上操作，Invoice 预览仍然清晰可读",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "currency-tax-calc",
+      "name": "多币种 + 税费自动计算",
+      "description": "支持 USD/EUR/GBP/CAD/AUD，税费百分比自动计算税额",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    },
+    {
+      "id": "clean-output",
+      "name": "输出无 branding/logo",
+      "description": "下载的 PDF 完全干净，无任何 InvoiceForge branding",
+      "passes": false,
+      "screenshot": null,
+      "verified_at": null,
+      "notes": ""
+    }
+  ]
+}
